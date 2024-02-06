@@ -1,1 +1,9 @@
-I'm not sure how best to use the wiki yet. . .
+# Product Areas
+
+
+* Basics
+* Demo
+* Solo Solving
+* Collaborative Solving
+* Resolutions (Post Solve)
+* Facilitation (Consulting / 3rd Party)
